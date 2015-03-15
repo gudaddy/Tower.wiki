@@ -20,6 +20,7 @@
 * Settings
 * User accounts
 * Shake to get new card
+* Ability to detect when tower collapses
 
 # Timeline
 ## Version 0.1 (alpha)
