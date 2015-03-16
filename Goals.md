@@ -21,6 +21,7 @@
 * User accounts
 * Shake to get new card
 * Ability to detect when tower collapses
+* Scale text size if number of char is greater than a certain length
 
 # Timeline
 ## Version 0.1 (alpha)
