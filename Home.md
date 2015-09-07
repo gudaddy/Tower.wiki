@@ -13,7 +13,7 @@ $ git push
 $ git status  
 
 Adb:
-$ adb devices
-$ adb shell
-$ adb logcat TowerRules*:D *:S
-$ adb logcat -c
+$ adb devices  
+$ adb shell  
+$ adb logcat TowerRules*:D *:S  
+$ adb logcat -c  
