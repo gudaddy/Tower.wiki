@@ -12,7 +12,7 @@ $ git commit [-m "comment"]
 $ git push  
 $ git status  
 
-Adb:
+Adb:  
 $ adb devices  
 $ adb shell  
 $ adb logcat TowerRules*:D *:S  
